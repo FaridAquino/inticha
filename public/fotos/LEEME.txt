@@ -1,0 +1,4 @@
+Coloca aquí las fotos:
+  promocion.jpg  -> foto general de la promoción
+  1.jpg ... 18.jpg -> foto de cada estudiante (mismo orden que en src/config.js)
+Si falta alguna foto, la página muestra un espacio o la inicial del nombre.
