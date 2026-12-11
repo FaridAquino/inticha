@@ -10,7 +10,6 @@ const Pin = ({ color = "#52611A", size = 40, grosor = 2 }) => (
 
 export default function Invitacion() {
   const [fotoOk, setFotoOk] = useState(Boolean(CONFIG.fotoGeneral));
-  const mapa = CONFIG.mapa || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(CONFIG.lugar);
 
   return (
     <section className="evento decorado" id="invitacion">
@@ -46,14 +45,8 @@ export default function Invitacion() {
         </div>
         <div className="tarjeta tarjeta-lugar rv">
           <Pin />
-          <div style={{ display: "flex", flexDirection: "column", gap: 6, flex: "1 1 220px" }}>
-            <span className="etq">Lugar</span>
-            <span className="dato">{CONFIG.lugar}</span>
-          </div>
-          <a className="btn btn-oscuro" href={mapa} target="_blank" rel="noopener noreferrer">
-            <Pin color="#FFCB4D" size={22} grosor={2.2} />
-            Ver ubicación
-          </a>
+          <span className="etq">Lugar</span>
+          <span className="dato">{CONFIG.lugar}</span>
         </div>
       </div>
     </section>

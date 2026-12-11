@@ -1,9 +1,7 @@
 # Promoción INTICHA — invitación web (React + Vite)
 
 ## Ejecutar en tu laptop
-La primera vez: doble clic en **INSTALAR-Y-ABRIR.bat** (instala Node.js y Git si faltan, las dependencias, abre VS Code y la página).
-
-Luego, desde la terminal de VS Code:
+Requisitos: Node.js instalado. Desde la terminal, en la carpeta del proyecto:
 ```bash
 npm install      # solo la primera vez
 npm run dev      # abre http://localhost:5173
@@ -11,7 +9,7 @@ npm run dev      # abre http://localhost:5173
 
 ## Cambiar los datos
 - Fecha, hora, lugar, WhatsApp, nombres: `src/config.js`
-- Fotos: carpeta `public/fotos` (`promocion.jpg` y `1.jpg` … `18.jpg`)
+- Fotos: carpeta `public/fotos` (`promocion.jpeg` y `foto<Nombre>.jpeg` por cada estudiante)
 
 ## Estructura
 | Archivo | Sección de la página |
@@ -21,7 +19,6 @@ npm run dev      # abre http://localhost:5173
 | `src/components/FranjaShipiba.jsx` | Franja inspirada en el kené shipibo |
 | `src/components/Invitacion.jsx` | Foto general, fecha, hora y lugar |
 | `src/components/Promocion.jsx` | Galería de los 18 estudiantes + dedicatoria |
-| `src/components/Confirmar.jsx` | Confirmar asistencia por WhatsApp |
 | `src/components/PiePagina.jsx` | Pie de página |
 | `src/components/Decoracion.jsx` | Palmeras y gallito de las rocas |
 | `src/index.css` | Todos los estilos y animaciones |

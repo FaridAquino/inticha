@@ -5,8 +5,8 @@ import Portada from "./components/Portada.jsx";
 import FranjaShipiba from "./components/FranjaShipiba.jsx";
 import Invitacion from "./components/Invitacion.jsx";
 import Promocion from "./components/Promocion.jsx";
-import Confirmar from "./components/Confirmar.jsx";
 import PiePagina from "./components/PiePagina.jsx";
+import GuiaVoz from "./components/GuiaVoz.jsx";
 
 export default function App() {
   // Cuando las nubes se abren: se habilita el scroll y aparece el sol
@@ -42,9 +42,9 @@ export default function App() {
         <Invitacion />
         <Promocion />
         <FranjaShipiba />
-        <Confirmar />
       </main>
       <PiePagina />
+      <GuiaVoz />
     </>
   );
 }

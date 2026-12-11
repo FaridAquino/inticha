@@ -28,7 +28,7 @@ function Alumno({ alumno, i }) {
 export default function Promocion() {
   return (
     <section className="promo decorado" id="promocion">
-      <Gallito style={{ top: 6, right: "3%" }} />
+      <Gallito soloPc style={{ top: 6, right: "3%" }} />
       <Palmera soloPc style={{ left: 0 }} />
       <Palmera chica soloPc style={{ left: "9%" }} />
 
@@ -41,7 +41,13 @@ export default function Promocion() {
         {CONFIG.alumnos.map((a, i) => <Alumno key={i} alumno={a} i={i} />)}
       </div>
 
-      <figure className="dedicatoria rv">
+      <figure className="dedicatoria rv" id="dedicatoria">
+        <div className="maestra-foto">
+          <svg viewBox="-60 -60 120 120" aria-hidden="true">
+            <g className="rayos"><circle r="55" fill="none" stroke="#F7B32B" strokeWidth="8" strokeDasharray="10 6" /></g>
+          </svg>
+          <img src={rutaFoto(CONFIG.fotoMaestra)} alt={"Foto de la maestra " + CONFIG.maestra} />
+        </div>
         <blockquote>«Gracias, mis pequeños soles, por haber sido luz en mi vida.»</blockquote>
         <figcaption>— {CONFIG.maestra}</figcaption>
       </figure>

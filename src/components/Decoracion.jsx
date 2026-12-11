@@ -8,10 +8,14 @@ export function Palmera({ chica = false, espejo = false, soloPc = false, style }
   );
 }
 
-export function Gallito({ soloPc = false, style }) {
+export function Gallito({ soloPc = false, className = "", style }) {
   return (
-    <svg className={"deco gallito" + (soloPc ? " solo-pc" : "")} viewBox="0 0 230 200" aria-hidden="true" style={style}>
-      <use href="#gallito" />
-    </svg>
+    <img
+      className={["deco gallito", soloPc && "solo-pc", className].filter(Boolean).join(" ")}
+      src={`${import.meta.env.BASE_URL}gallitoRocas-web.webp`}
+      alt=""
+      aria-hidden="true"
+      style={style}
+    />
   );
 }
